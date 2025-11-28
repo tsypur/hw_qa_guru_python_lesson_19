@@ -1,0 +1,8 @@
+pydantic
+pydantic-settings
+allure-python-commons
+pytest
+selene>=2.0.0b17
+appium-python-client
+allure-pytest
+python-dotenv
